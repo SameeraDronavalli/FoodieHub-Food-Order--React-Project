@@ -1,16 +1,43 @@
-# React + Vite
+# 🍴 FoodieHub - Online Food Ordering App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FoodieHub is a responsive online food ordering web app built using **React (Vite)**.  
+Users can browse the menu, add items to the cart, and place orders easily.  
+Admins can manage orders through a simple dashboard.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+🔗 [Click here to view the app](https://foodie-hub-food-order-react-project.vercel.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- React (Vite)
+- Tailwind CSS
+- React Router DOM
+- useState & useEffect hooks
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Features
+- 🍕 View menu and add items to cart  
+- 🛒 View and manage cart items  
+- 🔐 Separate login for users and admin  
+- 📊 Admin dashboard to track orders  
+- 📱 Fully responsive design
+
+
+
+---
+
+## 🧠 Getting Started
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/SameeraDronavalli/FoodieHub-Food-Order--React-Project.git
+2️⃣ Install Dependencies
+npm install
+
+3️⃣ Run the Project
+npm run dev
+
