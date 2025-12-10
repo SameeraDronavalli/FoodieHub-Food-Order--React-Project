@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-
+//AdminLogin
 const AdminLogin = ({ setIsAdminLoggedIn }) => {
   const [admin, setAdmin] = useState({ email: "", password: "" });
   const navigate = useNavigate();
